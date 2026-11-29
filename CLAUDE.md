@@ -28,7 +28,7 @@ Registration, the sponsor form, and the Marketplace form are Alma's Jotform form
 
 ## Deployment
 
-GitHub Pages from `main`, repo `davidavalerio/willistonmusic.com`. `/deploy` ships changes.
+GitHub Pages from `main`, repo `davidavalerio/willistonmusic.com`. `_config.yml` keeps the instruction files (`CLAUDE.md`, `AGENTS.md`, `HISTORY.md`) out of the published site. `/deploy` ships changes.
 
 ## Domain
 
